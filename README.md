@@ -1,16 +1,20 @@
-## Hi there 👋
+ ### Hi, I'm Bohdan Khatsko
 
-<!--
-**vavun/vavun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Applied Mathematics student at **Lviv Polytechnic National University** (B.Sc. '29) and **IT & Digital
+Specialist at Nestlé Business Services (Lviv)**.
 
-Here are some ideas to get you started:
+I build production-oriented **Python / FastAPI** backends and **LLM / AI** tooling—focused on clean
+architecture, strict typing, automated testing, and measurable performance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Current focus:** Async Python (`FastAPI`, `Pydantic v2`, `pytest`, `mypy --strict`),
+PostgreSQL/Redis, LLM gateways & evaluation harnesses, and Algorithms & Data Structures.
+- **Location:** Lviv, Ukraine (UTC+2) — open to **global remote** and **visa-sponsored relocation** SWE /
+AI internships.
+  - **Contact:** [LinkedIn](https://linkedin.com/in/bohdan-khatsko) ·
+                 [Email](mailto:bohdan.khatsko@example.com)
+
+#### Featured Work
+  - [`llm-gateway`](https://github.com/vavun/llm-gateway) — Async FastAPI LLM gateway with strict typing
+    (`mypy --strict`), structured logging (`request_id`), concurrency limits, and `pytest` suite *(in active
+    development)*.
+  - *(Add your top 2–3 public, cleaned-up project links here with 1-line technical descriptions.)*
