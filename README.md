@@ -11,7 +11,7 @@ PostgreSQL/Redis, LLM gateways & evaluation harnesses, and Algorithms & Data Str
 - **Location:** Lviv, Ukraine (UTC+2) — open to **global remote** and **visa-sponsored relocation** SWE /
 AI internships.
   - **Contact:** [LinkedIn](https://linkedin.com/in/bohdan-khatsko) ·
-                 [Email](mailto:bohdan.khatsko@example.com)
+                 [Email](mailto:bohdan.khatsko.dev@gmail.com)
 
 #### Featured Work
   - [`llm-gateway`](https://github.com/vavun/llm-gateway) — Async FastAPI LLM gateway with strict typing
